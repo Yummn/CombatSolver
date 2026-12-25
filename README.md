@@ -9,8 +9,8 @@
 
 ### 本轮对应安装包
 
-- [手机 v0.113.0](https://github.com/Yummn/CombatSolver/releases/download/mobile-v113-pc-v111-20261117/CombatSolver-0.47.5-Android-v113.0.zip)
-- [电脑 v0.111.0（尚未实机回归）](https://github.com/Yummn/CombatSolver/releases/download/mobile-v113-pc-v111-20261117/CombatSolver-0.47.5-PC-v111.0.zip)
+- [手机 v0.113.0](https://github.com/Yummn/CombatSolver/releases/download/mobile-v113-pc-v111-20261117/%E6%88%98%E6%96%97%E8%B7%AF%E7%BA%BF%E6%B1%82%E8%A7%A3%E5%99%A8-0.47.5-%E6%89%8B%E6%9C%BA-v113.0.zip)
+- [电脑 v0.111.0（尚未实机回归）](https://github.com/Yummn/CombatSolver/releases/download/mobile-v113-pc-v111-20261117/%E6%88%98%E6%96%97%E8%B7%AF%E7%BA%BF%E6%B1%82%E8%A7%A3%E5%99%A8-0.47.5-%E7%94%B5%E8%84%91-v111.0.zip)
 
 以上只是本轮构建目标，其他游戏版本请查看相应历史发布；不能混装手机和电脑版。旧文档中的版本号、源码附件指引如与本节冲突，以本节及对应Release说明为准。
 
